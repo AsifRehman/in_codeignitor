@@ -262,8 +262,7 @@ function editFunc(id)
     type: 'post',
     dataType: 'json',
     success:function(response) {
-
-      $("#edit_category_name").val(response.name);
+      $("#edit_category_name").val(response.PartyCateg);
       $("#edit_active").val(response.active);
 
       // submit the edit from 
